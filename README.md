@@ -6,7 +6,7 @@ There are a lot of Discord bots, and they all claim to be all-in-one. Then you f
 
 OpenBot fixes that. The source is here, and the bot is built and maintained by its community. Nobody owns this bot but you.
 
-> **Status:** OpenBot is just getting started. This repository currently contains the project structure and documentation. There is no code to run yet.
+> **Status:** OpenBot is just getting started. The public website in [`apps/frontend`](apps/frontend/README.md) runs today. The bot, the backend and the dashboard have not been written yet.
 
 ## Planned features
 
